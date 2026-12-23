@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there, I'm ymyh2233 👋
 
-<!--
-**ymyh2233/ymyh2233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+I'm an independent developer and open-source enthusiast interested in building practical tools and interactive web experiences.
 
-Here are some ideas to get you started:
+### Interests
+- **AI Tools & Agents**: Exploring LLM workflows, agent skills, and automation tooling.
+- **HTML5 / H5 Games**: Creating lightweight, responsive browser-based indie games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Exploring
+- Open-source agentic frameworks and developer skills
+- Modern HTML5 game engines and Canvas/WebGL techniques
+- Ways to contribute to beginner-friendly open-source projects
